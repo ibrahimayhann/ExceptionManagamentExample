@@ -1,0 +1,62 @@
+# --- Build outputs ---
+target/
+build/
+out/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- IDEs & Tools ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+bin/
+.vscode/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temp files ---
+*.log
+*.tmp
+*.swp
+*.bak
+
+# --- Environment / Secrets ---
+.env
+application-*.yml
+application-*.yaml
+application-*.properties
+
+# --- Maven Wrapper ---
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+mvnw
+mvnw.cmd
+
+# --- Test coverage / Reports ---
+jacoco.exec
+coverage/
+reports/
+
+# --- System files ---
+*.orig
+*.rej
+*.swo
+*.class
+
+# --- Other ---
+*.war
+*.ear
+*.jar
+*.zip
+*.tar
+*.gz
+
+# --- OS specific temp folders ---
+ehthumbs.db
+Desktop.ini
